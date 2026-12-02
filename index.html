@@ -223,6 +223,87 @@ input[type=date].inp,input[type=month].inp{display:flex;align-items:center;min-h
 .toast.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
 .toast button{color:var(--acc);font-weight:800;filter:brightness(1.3)}
 @media (max-width:360px){.hero-v{font-size:30px}.hero-grid .hero-v{font-size:17.5px}.nav button{font-size:8.5px}}
+
+/* ── COMPACT (v7.2) ── */
+:root{--r:18px;--r-md:14px;--r-sm:11px}
+#view{padding:2px 12px calc(var(--safe-b) + 104px)}
+.sec-l{font-size:11px;margin:16px 4px 8px}
+.hdr .wrap{padding:calc(var(--safe-t) + 8px) 12px 8px;gap:10px}
+.avatar{width:32px;height:32px;font-size:13px}
+.hdr-t b{font-size:17px}
+.hdr-t small{font-size:10.5px}
+.sync{height:28px;padding:0 10px;font-size:10.5px}
+.hero{padding:15px 16px;margin-bottom:10px}
+.hero::after{width:130px;height:130px;right:-40px;top:-40px}
+.hero-l{font-size:11px}
+.hero-v{font-size:28px;margin:4px 0}
+.hero-s{font-size:11px}
+.hero-grid{gap:12px 10px}
+.hero-grid .hero-v{font-size:17px;margin:2px 0 0}
+.hero-grid .hero-l{font-size:10.5px}
+.acc{margin-bottom:8px}
+.acc-h{padding:10px 12px;gap:10px}
+.acc-h .ico{width:34px;height:34px}
+.acc-h .ico svg{width:18px;height:18px}
+.acc-h .rm b{font-size:13.5px}
+.acc-h .rm small{font-size:10.5px;margin-top:1px}
+.acc-h .rv{font-size:15px}
+.acc-l{padding:7px 12px 7px 56px;font-size:12px}
+.row{padding:9px 12px;min-height:48px;gap:10px}
+.row+.row::before{left:54px}
+.ico{width:32px;height:32px;font-size:12px}
+.ico svg{width:17px;height:17px}
+.rt{font-size:13px}
+.rs{font-size:10.5px;margin-top:2px}
+.rv{font-size:13px}
+.rv small{font-size:9.5px;margin-top:2px}
+.tag{font-size:9.5px;padding:1px 6px;border-radius:5px}
+.empty{padding:16px 12px;font-size:12px}
+.blk{margin-bottom:8px}
+.bh{padding:11px 12px;min-height:50px;gap:10px}
+.bh .dotc{width:8px;height:8px}
+.bh .bt b{font-size:14px}
+.bh .bt small{font-size:10.5px;margin-top:2px}
+.bh .bv{font-size:15px}
+.chev{width:17px;height:17px}
+.base{padding:9px 12px;font-size:12px}
+.stats{padding:8px 12px;gap:5px}
+.stat{font-size:10.5px;padding:4px 8px}
+.mh{padding:8px 12px}
+.mh span,.mh em{font-size:11px}
+.mh .chev{width:14px;height:14px}
+.bf button{padding:10px;font-size:13px;gap:6px}
+.bf button+button{padding:10px 16px}
+.bf svg{width:15px;height:15px}
+.newblk{padding:11px;font-size:13px}
+.newblk svg{width:15px;height:15px}
+.nav .wrap{padding:4px 2px calc(var(--safe-b) + 4px)}
+.nav button{padding:5px 0;font-size:9.5px;gap:2px}
+.nav button svg{width:21px;height:21px}
+.fab{width:50px;height:50px;bottom:calc(var(--safe-b) + 70px);right:max(14px,calc(50vw - var(--maxw)/2 + 14px))}
+.fab svg{width:24px;height:24px}
+#sheet{padding:0 16px calc(var(--safe-b) + 14px);border-radius:20px 20px 0 0}
+.sh-hd{grid-template-columns:70px 1fr 70px;padding:10px 0 4px}
+.sh-hd b{font-size:14.5px}
+.amt{padding:12px 0 4px}
+.amt input{font-size:36px}
+.amt span{font-size:20px}
+.fl{margin-top:11px}
+.fl>label,.fl>.lb{font-size:11px;margin:0 2px 5px}
+.inp{height:44px;padding:0 12px}
+input[type=date].inp,input[type=month].inp{min-height:44px}
+.chips{gap:6px}
+.chips.scroll{margin:0 -16px;padding:0 16px 2px}
+.chip span{height:34px;padding:0 13px;font-size:12.5px;border-radius:17px}
+.seg{border-radius:12px;padding:3px;gap:3px}
+.seg .chip span{height:34px;border-radius:9px}
+.types .chip span{min-height:44px;font-size:11.5px;border-radius:12px}
+.btn{height:46px;border-radius:23px;font-size:14px;margin-top:16px}
+.btn.del,.btn.sec{margin-top:8px}
+.set-row{padding:11px 0;font-size:13px}
+.accents button{width:28px;height:28px}
+.toast{padding:10px 15px;font-size:12px;bottom:calc(var(--safe-b) + 130px)}
+@media (max-width:360px){.hero-v{font-size:25px}.hero-grid .hero-v{font-size:15.5px}.nav button{font-size:8.5px}.rt{font-size:12.5px}}
 </style>
 </head>
 <body>
@@ -235,7 +316,6 @@ input[type=date].inp,input[type=month].inp{display:flex;align-items:center;min-h
     <svg width="20" height="20" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2c-2 1.5-4.5 2.4-7.2 2.4-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>
     Continuer avec Google
   </button>
-  <button class="lg-off" data-act="offline">Continuer sans compte (données sur cet appareil)</button>
 </div>
 
 <div id="app" hidden>
@@ -322,14 +402,14 @@ function fmonth(ym){if(!ym)return'Sans date';const[y,m]=ym.split('-');return `${
    D = { v:7, updatedAt, blocks:[{id,tab,sec,title,cur,kind,base,start,signL}], entries:{blockId:[ligne…]}, phcClients:[] }
    ligne = {id,date,desc,amt,sign,arch, + client/via/fee/pay/freq selon le type}            */
 function defaultBlocks(){return[
-  {id:'phc',tab:'phc',sec:'',title:'Clients PHC',cur:'€',kind:'phc',base:12224},
-  {id:'aziz',tab:'aziz',sec:'',title:'Solde Aziz',cur:'€',kind:'solde',base:10295,signL:['Entrée d’argent','Payé pour lui']},
+  {id:'phc',tab:'phc',sec:'',title:'Clients PHC',cur:'€',kind:'phc',base:0},
+  {id:'aziz',tab:'aziz',sec:'',title:'Solde Aziz',cur:'€',kind:'solde',base:0,signL:['Entrée d’argent','Payé pour lui']},
   {id:'airbnb',tab:'studio',sec:'',title:'Airbnb',cur:'€',kind:'location',base:0,start:'2026-11'},
   {id:'booking',tab:'studio',sec:'',title:'Booking',cur:'DT',kind:'location',base:0},
   {id:'tunrooms',tab:'studio',sec:'',title:'Tunrooms',cur:'DT',kind:'location',base:0},
-  {id:'azizDT',tab:'amine',sec:'Aziz',title:'Aziz me doit',cur:'DT',kind:'dette',base:8000},
-  {id:'hatemDT',tab:'amine',sec:'Hatem',title:'Hatem me doit',cur:'DT',kind:'dette',base:4600},
-  {id:'hatemEUR',tab:'amine',sec:'Hatem',title:'Je dois à Hatem',cur:'€',kind:'jedois',base:300},
+  {id:'azizDT',tab:'amine',sec:'Aziz',title:'Aziz me doit',cur:'DT',kind:'dette',base:0},
+  {id:'hatemDT',tab:'amine',sec:'Hatem',title:'Hatem me doit',cur:'DT',kind:'dette',base:0},
+  {id:'hatemEUR',tab:'amine',sec:'Hatem',title:'Je dois à Hatem',cur:'€',kind:'jedois',base:0},
   {id:'amine',tab:'amine',sec:'Moi',title:'Mes mouvements',cur:'€',kind:'simple',base:0},
   {id:'charges',tab:'charges',sec:'',title:'Charges fixes',cur:'€',kind:'charges',base:0},
 ]}
@@ -342,42 +422,19 @@ function normalize(d){
 }
 /* Mise à jour demandée : PHC repart de 12 224 € net, Aziz de 10 295 € ; anciennes lignes archivées (consultables) */
 function rebase(n,virement){
+  n.blocks.find(b=>b.id==='phc').base=12224;n.blocks.find(b=>b.id==='aziz').base=10295;
   n.entries.phc.forEach(e=>e.arch=true);
   if(virement)n.entries.phc.push({id:'virlog',date:'2026-06-30',desc:'Virement logement',client:'',via:'',amt:num(virement),sign:-1,arch:true});
   n.entries.aziz.forEach(e=>e.arch=true);
   return n;
 }
 /* Ancien format v5 (fichier Drive actuel, jamais modifié) */
-const DEF5={
-  phc:[
-    {id:'p1',date:'2025-01-01',client:'',desc:'2 820 €',amt:2820,via:''},{id:'p2',date:'2025-01-01',client:'BC',desc:'',amt:462,via:''},
-    {id:'p3',date:'2025-01-01',client:'CJM',desc:'',amt:425,via:''},{id:'p4',date:'2025-01-01',client:'',desc:'1 146 €',amt:1146,via:''},
-    {id:'p5',date:'2025-01-01',client:'Billets avion',desc:'Avance parents',amt:420,via:''},{id:'p6',date:'2025-01-01',client:'',desc:'663 €',amt:663,via:''},
-    {id:'p7',date:'2025-01-01',client:'CJM',desc:'2ème versement',amt:663,via:''},{id:'p8',date:'2025-01-01',client:'BC',desc:'2ème versement',amt:895,via:''},
-    {id:'p9',date:'2025-01-01',client:'Volange',desc:'',amt:234,via:''},{id:'p10',date:'2025-01-01',client:'Volange',desc:'',amt:580,via:'S'},
-    {id:'p11',date:'2025-01-01',client:'Volange',desc:'',amt:300,via:'B'},{id:'p12',date:'2025-01-01',client:'BC PROD',desc:'',amt:930,via:'B'},
-    {id:'p13',date:'2025-01-01',client:'Nama',desc:'',amt:117,via:'S'},{id:'p14',date:'2025-01-01',client:'Nomis PROD',desc:'',amt:351,via:'B'},
-    {id:'p15',date:'2025-01-01',client:'Novedad',desc:'',amt:390,via:'S'},{id:'p16',date:'2026-06-01',client:'Belges PROD',desc:'',amt:312,via:'B'},
-    {id:'p17',date:'2026-06-01',client:'Astra PROD',desc:'',amt:312,via:''},{id:'p18',date:'2026-06-01',client:'Belges PROD',desc:'2ème versement',amt:70,via:'B'},
-  ],
-  aziz:[],
-  airbnb:[
-    {id:'jan1',date:'2025-01-01',desc:'Revenus bruts',amt:1600,type:'credit'},{id:'jan2',date:'2025-01-01',desc:'Billets avion (1)',amt:370,type:'debit'},
-    {id:'jan3',date:'2025-01-01',desc:'Billets avion (2)',amt:420,type:'debit'},{id:'ab1',date:'2025-05-01',desc:'Réservation 1',amt:142,type:'credit'},
-    {id:'ab2',date:'2025-05-08',desc:'Réservation 2',amt:103,type:'credit'},{id:'ab3',date:'2025-05-15',desc:'Réservation 3',amt:160,type:'credit'},
-  ],
-  tunrooms:[],hatem:[],amine:[],
-  azizDT:[{id:'adt1',date:'2025-01-01',desc:'TOTO',amt:1000,type:'debit'},{id:'adt2',date:'2025-01-01',desc:'Virement Haïfa',amt:1000,type:'debit'}],
-  hatemDT:[{id:'hdt1',date:'2026-06-01',desc:'Cigarettes',amt:400,type:'debit'}],
-  charges:[{id:'c1',desc:'ChatGPT',amt:20,freq:'Mensuel'},{id:'c2',desc:'SIM',amt:15,freq:'Mensuel'},{id:'c3',desc:'Coiffeur',amt:15,freq:'Mensuel'},{id:'c4',desc:'Revolut',amt:10,freq:'Mensuel'},{id:'c5',desc:'Salle de sport',amt:35,freq:'Mensuel'}],
-  cfg:{azizSolde:5030,hatemSolde:300,azizDette:8000,hatemDette:4600,virementLogement:3574},
-  phcClients:['BC','CJM','Novedad','BC PROD','Nomis PROD','Nama','Volange','Belges PROD','Astra PROD','Billets avion'],
-};
+const DEF5={}; // aucune donnée dans le code : tout vient de Google Drive
 function fromV5(o){
   o={...DEF5,...(o||{})};const n=blank();const sg=t=>t==='debit'?-1:1;const c=o.cfg||{};
   const base=e=>({id:e.id||uid(),date:e.date||'',desc:e.desc||'',amt:Math.abs(num(e.amt))});
   const set=(id,k,v)=>{const b=n.blocks.find(x=>x.id===id);if(b&&v!=null)b[k]=num(v)};
-  set('azizDT','base',c.azizDette);set('hatemDT','base',c.hatemDette);set('hatemEUR','base',c.hatemSolde);
+  set('azizDT','base',c.azizDette??8000);set('hatemDT','base',c.hatemDette??4600);set('hatemEUR','base',c.hatemSolde??300);
   n.entries.phc=(o.phc||[]).map(e=>({...base(e),sign:1,client:e.client||'',via:e.via||''}));
   n.entries.aziz=(o.aziz||[]).map(e=>({...base(e),sign:sg(e.type),status:e.status||''}));
   n.entries.airbnb=(o.airbnb||[]).map(e=>({...base(e),sign:sg(e.type),fee:0,pay:''}));
@@ -430,7 +487,7 @@ const signLabels=b=>{const s=kindOf(b).signs;if(!s)return null;return b.signL?s.
 
 /* ═══════════ STOCKAGE LOCAL ═══════════ */
 function loadUI(){try{UI=JSON.parse(localStorage.getItem(LS_UI))||{}}catch{UI={}}
-  UI={theme:'auto',accent:'#5b7cff',c:{},lastPay:{},tab:'home',...UI};UI.c=UI.c||{};UI.lastPay=UI.lastPay||{}}
+  UI={theme:'auto',accent:'#5b7cff',c:{},lastPay:{},tab:'home',...UI};UI.c={};UI.lastPay=UI.lastPay||{}}
 function saveUI(){try{localStorage.setItem(LS_UI,JSON.stringify(UI))}catch{}}
 function loadLocal(){
   try{const s=localStorage.getItem(LS_DATA);if(s)return normalize(JSON.parse(s))}catch{}
@@ -580,7 +637,7 @@ function viewTab(T){
 }
 function block(b){
   const K=kindOf(b),T=tabOf(b.tab),c=calc(b),key='b:'+b.id,list=[...(D.entries[b.id]||[])];
-  const off=isOff(key,false);
+  const off=isOff(key,true);
   let sub=`${K.totL} · ${c.n} ligne${c.n>1?'s':''}`;
   if(c.archN)sub+=` · ${c.archN} archivée${c.archN>1?'s':''}`;
   let h=`<section class="blk${off?' off':''}" style="--c:var(${T.c})"><button class="bh" data-act="fold" data-k="${key}"><span class="dotc"></span><span class="bt"><b><span>${esc(b.title)}</span>${b.cur==='DT'?'<i class="tag dt" style="font-style:normal">DT</i>':''}</b><small>${sub}</small></span><span class="bv num">${money(c.total,b.cur)}</span><span class="chev">${svg('chev',2.2)}</span></button><div class="fold"><div><div class="bb">`;
@@ -823,7 +880,7 @@ function boot(){
   const h=readHash();loadToken();
   const was=localStorage.getItem('was')==='1';
   if(!token&&was&&!h.error&&canSilent()){localStorage.setItem('silentAt',Date.now());signIn(true);return}
-  if(!token&&!was&&!localStorage.getItem('offline')){$('#login').classList.add('on');return}
+  if(!token&&!was){$('#login').classList.add('on');return}
   showApp();
   if(token){fetchUser();pull()}else setSync(was?'expired':'local');
 }
